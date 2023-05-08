@@ -28,7 +28,7 @@ However some of the objects require a certain condition to grow, try and figure 
 ***
 
 
-Planting ten trees can finally make the land a safe place. Quickly plant more trees! 
+Planting ten grasses and ten bushes can finally make the land a safe place!
 
 You can look around the surroundings. 
 
@@ -38,7 +38,7 @@ Oh! This land is still polluted, and your life is decreasing again. Please help 
 ***
 
 
-There are also some treasure chests to find, excitements guaranteed! 
+There are also some treasure chests to find, expand your inventory bar and excitements guaranteed! 
 
 
  
