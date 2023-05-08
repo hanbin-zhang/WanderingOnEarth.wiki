@@ -77,7 +77,7 @@ Moving close to them to collect the treasures.
 ### State Condition
 
 **To evolve to safe state** 
-Requirements: 10 trees and 10 bushes
+Requirements: 10 grasses and 10 bushes
 
 ### Planting Condition
 * Rabbit -- 3xGrass
