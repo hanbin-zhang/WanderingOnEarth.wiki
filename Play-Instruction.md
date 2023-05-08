@@ -18,11 +18,20 @@ You can use your preparing equipment by pressing the O key.
 
 Then you can place items on the land! Quickly plant some trees! 
 
+
+***
+### Green Value
+
+Before you start, you have to know the concept of a key measure in the game, the **_Green Value_**.
+
+Green value is a key measure 
+
+
 ***
 
 Objects that you planted can grow.
 
-However some of the objects require a certain condition to grow, try and figure them out!
+However, some of the objects require a certain condition to grow, try and figure them out!
 
 
 ***
@@ -60,5 +69,19 @@ Moving close to them to collect the treasures.
 3. Bear
 4. Pig
 
+***
 
- 
+
+# Cheat Sheet:
+
+### State Condition
+
+**To evolve to safe state** 
+Requirements: 10 trees and 10 bushes
+
+### Planting Condition
+* Rabbit -- 3xGrass
+* Deer -- 3xBush
+
+### Evolving Condition
+* ????
