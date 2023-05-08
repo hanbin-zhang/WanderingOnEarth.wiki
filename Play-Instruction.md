@@ -1,4 +1,4 @@
-# Guidance Board: 
+# Guidance: 
 
 Hi, you have entered this polluted world where occasional sandstorms reduce your life. Protect yourself and help make the world a better place! 
 
