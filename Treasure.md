@@ -6,7 +6,7 @@ When they are in your visual range, you can surely recognize it as a treasure.
 
 Moving close to them to collect the treasures.
 
-Available Item List:
+**Available Item List:**
 1. Tree (5 green value each)
 2. Flower (5 green value each)
 3. Bear
