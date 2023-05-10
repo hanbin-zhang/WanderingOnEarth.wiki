@@ -37,11 +37,18 @@ However, some of the objects require a certain condition to grow, try and figure
 ***
 
 
-Planting ten grasses and ten bushes can finally make the land a safe place!
+Planting ten grasses and ten bushes can finally make the area a safe place!
 
-You can look around the surroundings. 
+As you wander the land, you may walk into other polluted areas.
 
-Oh! This land is still polluted, and your life is decreasing again. Please help make this land better! 
+Being in a polluted area will reduce your life again. Please help make this land better! 
+
+
+***
+
+The objects you plant will also die.
+
+When a living object dies, its green value disappears. Please keep maintaining the land!
 
 
 ***
@@ -64,10 +71,15 @@ Moving close to them to collect the treasures.
 
 
 ### **Available Item List:** 
-1. Tree (5 green value each)
-2. Flower (5 green value each)
-3. Bear
-4. Pig
+1. Grass (1 green value each)
+2. Bush (1 green value each)
+3. Deer (3 green value each)
+4. Rabbit (2 green value each)
+5. Tree (5 green value each)
+6. Bear (10 green value each)
+7. Flower (5 green value each)
+8. Pig (10 green value each)
+9. Penguin (5 green value each)
 
 ***
 
@@ -82,6 +94,8 @@ Requirements: 10xGrass and 10xBush
 ### Planting Condition
 * Rabbit -- 3xGrass
 * Deer -- 3xBush
+* Bear -- 3xTree
+* Pig -- 3xFlower
 
 ### Evolving Condition
 * Tree -- stage 2 -- 3xBush
